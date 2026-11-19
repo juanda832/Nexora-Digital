@@ -3,169 +3,149 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#07111f" />
-    <meta name="description" content="Nexora Digital es una muestra de desarrollo web de Juan Daniel Marín en La Paz, Bolivia. Conoce un sitio empresarial publicado y solicita tu propia página." />
-    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#f6f4ef" />
+    <meta name="description" content="Juan Daniel Marín crea páginas web claras y adaptables, corrige interfaces y localiza contenido digital. Revisa trabajo publicado, demos y servicios con alcance definido." />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Nexora Digital — Desarrollo web por Juan Daniel Marín" />
-    <meta property="og:description" content="Sitios web claros y adaptables. Revisa un proyecto publicado y solicita tu página." />
-    <title>Nexora Digital | Desarrollo web por Juan Daniel Marín</title>
+    <meta property="og:title" content="Nexora Digital — Web clara, trabajo visible" />
+    <meta property="og:description" content="Portafolio personal de Juan Daniel Marín, desarrollador web en La Paz, Bolivia." />
+    <meta property="og:image" content="https://nexora-digital-phi.vercel.app/assets/juanda-profile-2026.jpg" />
+    <title>Nexora Digital — Desarrollo web por Juan Daniel Marín</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/styles.css?v=2" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css?v=6" />
+    <script src="js/main.js?v=4" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#main-content">Saltar al contenido</a>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-    <header class="site-header" data-header>
+    <header class="site-header">
       <div class="container header-inner">
         <a class="brand" href="#inicio" aria-label="Nexora Digital, inicio">
-          <span class="brand-symbol" aria-hidden="true">N</span>
-          <span>Nexora<span class="brand-accent">Digital</span></span>
+          <span class="brand-mark" aria-hidden="true">N</span>
+          <span>Nexora<span class="brand-light">Digital</span></span>
         </a>
-
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Abrir menú" data-menu-toggle>
-          <span></span><span></span>
-        </button>
-
-        <nav class="site-nav" id="site-navigation" aria-label="Navegación principal" data-navigation>
-          <a href="#inicio">Inicio</a>
-          <a href="#servicios">Servicios</a>
-          <a href="#proyectos">Proyectos</a>
-          <a href="#nosotros">Nosotros</a>
-          <a href="#contacto">Contacto</a>
-          <a class="nav-button" href="#contacto">Consulta gratuita <span aria-hidden="true">↗</span></a>
+        <details class="mobile-menu">
+          <summary aria-label="Abrir navegación">Menú <span aria-hidden="true">＋</span></summary>
+          <nav aria-label="Navegación móvil">
+            <a href="#servicios">Servicios</a><a href="#trabajo">Trabajo</a><a href="#proceso">Proceso</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a>
+          </nav>
+        </details>
+        <nav class="desktop-nav" aria-label="Navegación principal">
+          <a href="#servicios">Servicios</a><a href="#trabajo">Trabajo</a><a href="#proceso">Proceso</a><a href="#sobre-mi">Sobre mí</a>
+          <a class="nav-cta" href="#contacto">Hablemos <span aria-hidden="true">↗</span></a>
         </nav>
       </div>
     </header>
 
-    <main id="main-content">
+    <main id="contenido">
       <section class="hero" id="inicio">
-        <div class="hero-grid-pattern" aria-hidden="true"></div>
-        <div class="hero-glow glow-top" aria-hidden="true"></div>
-        <div class="container hero-layout">
-          <div class="hero-content reveal">
-            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Juan Daniel Marín · Desarrollador web · La Paz 🇧🇴</p>
-            <h1>Tu negocio merece una web que se vea bien y sea <em>fácil de usar.</em></h1>
-            <p class="hero-description">Diseño y desarrollo páginas adaptables para presentar tus servicios, explicar tu propuesta y facilitar que te contacten.</p>
-            <p class="hero-location">Nexora Digital es mi proyecto de portafolio. Puedes revisar un sitio empresarial publicado antes de contratarme.</p>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Desarrollador web independiente · La Paz, Bolivia</p>
+            <h1>Tu web, clara desde el <em>primer vistazo.</em></h1>
+            <p class="hero-lede">Creo páginas que explican bien lo que ofreces, funcionan en celular y hacen sencillo el siguiente paso para tus visitantes.</p>
             <div class="hero-actions">
-              <a class="button button-primary" href="#contacto">Cuéntame tu proyecto <span aria-hidden="true">↗</span></a>
-              <a class="button button-secondary" href="#proyectos">Ver un trabajo publicado <span aria-hidden="true">↓</span></a>
+              <a class="button button-primary" href="#servicios">Ver servicios <span aria-hidden="true">↓</span></a>
+              <a class="button button-quiet" href="#trabajo">Explorar proyectos <span aria-hidden="true">↗</span></a>
             </div>
-            <div class="hero-assurance" aria-label="Ventajas de Nexora Digital">
-              <span><i aria-hidden="true">✦</i> Alcance claro antes de empezar</span>
-              <span><i aria-hidden="true">✦</i> Diseño adaptable a celular</span>
+            <div class="hero-facts" aria-label="Datos de trabajo">
+              <span>Trato directo</span><span>HTML · CSS · JavaScript · React</span><span>Español · English</span>
             </div>
           </div>
-
-          <div class="hero-interface reveal reveal-delay" aria-label="Visual de una solución digital de Nexora">
-            <div class="interface-orbit orbit-large" aria-hidden="true"></div>
-            <div class="interface-orbit orbit-small" aria-hidden="true"></div>
-            <div class="interface-panel">
-              <div class="panel-top"><span class="panel-logo">N</span><span>Nexora / Vista conceptual</span><span class="panel-live"><i></i> Demo</span></div>
-              <div class="panel-heading"><div><span>Diseño de interfaz</span><strong>Tu negocio,<br />bien presentado.</strong></div><div class="panel-rate" aria-hidden="true">↗</div></div>
-              <div class="panel-chart" aria-hidden="true"><span class="chart-axis axis-one"></span><span class="chart-axis axis-two"></span><span class="chart-axis axis-three"></span><svg viewBox="0 0 380 160" preserveAspectRatio="none"><defs><linearGradient id="chartArea" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9ca8ff" stop-opacity=".46"/><stop offset="1" stop-color="#9ca8ff" stop-opacity="0"/></linearGradient></defs><path d="M0 128 C21 135,39 120,61 116 C82 112,89 133,112 104 C135 76,146 102,171 87 C193 74,207 94,229 63 C251 32,273 61,291 38 C315 7,336 30,380 0 V160 H0Z" fill="url(#chartArea)"/><path d="M0 128 C21 135,39 120,61 116 C82 112,89 133,112 104 C135 76,146 102,171 87 C193 74,207 94,229 63 C251 32,273 61,291 38 C315 7,336 30,380 0" fill="none" stroke="#c4cbff" stroke-width="3" vector-effect="non-scaling-stroke"/></svg></div>
-              <div class="panel-metrics"><div><span>Más foco</span><strong>Automatiza</strong></div><div><span>Mejor experiencia</span><strong>Conecta</strong></div><div><span>Decisiones claras</span><strong>Escala</strong></div></div>
+          <div class="hero-visual">
+            <div class="portrait-frame">
+              <img src="assets/juanda-profile-2026.jpg" width="900" height="1124" alt="Retrato profesional de Juan Daniel Marín, creado con edición asistida por IA a partir de una fotografía propia" fetchpriority="high" />
+              <div class="portrait-caption"><span class="caption-kicker">QUIÉN CONSTRUYE TU WEB</span><strong>Juan Daniel Marín</strong><span>Desarrollador · La Paz, Bolivia</span></div>
             </div>
-            <div class="interface-chip chip-automation"><span>↗</span><div><small>Flujo automatizado</small><strong>Listo para escalar</strong></div></div>
-            <div class="interface-chip chip-ai"><span>✦</span><div><small>Inteligencia artificial</small><strong>Aplicada a tu equipo</strong></div></div>
-            <p class="interface-caption"><span></span> Visual de ejemplo · Sin métricas de clientes</p>
+            <a class="work-float" href="https://juanda832.github.io/civiltelecom/" target="_blank" rel="noopener noreferrer">
+              <img src="assets/civiltelecom-site.png" width="1265" height="712" alt="Vista previa del sitio publicado de CIVILTELECOM" />
+              <span><small>TRABAJO PUBLICADO</small><strong>CIVILTELECOM S.R.L.</strong><i aria-hidden="true">↗</i></span>
+            </a>
+            <p class="image-disclosure">Retrato editado con IA desde una foto propia.</p>
           </div>
         </div>
       </section>
 
-      <section class="signal-bar" aria-label="Servicios principales">
-        <div class="container signal-content"><span>Desarrollo web</span><i></i><span>Inteligencia artificial</span><i></i><span>Automatización</span><i></i><span>Soluciones empresariales</span></div>
+      <section class="fact-strip" aria-label="Especialidades">
+        <div class="container fact-strip-inner"><span>La Paz, Bolivia</span><i aria-hidden="true"></i><span>Web para pequeños negocios</span><i aria-hidden="true"></i><span>Frontend y localización</span><i aria-hidden="true"></i><span>Alcance acordado antes de empezar</span></div>
       </section>
 
       <section class="section services" id="servicios">
         <div class="container">
-          <div class="section-header reveal">
-            <div><p class="eyebrow">01 — Servicios</p><h2>Lo que tu empresa necesita para <em>avanzar.</em></h2></div>
-            <p>Soluciones claras para ganar presencia, eficiencia y capacidad de crecimiento.</p>
+          <div class="section-head">
+            <div><p class="eyebrow">01 / Servicios</p><h2>Una oferta clara.<br /><em>Un alcance acordado.</em></h2></div>
+            <p>Elige el trabajo que necesitas y revisa los detalles completos en la plataforma antes de contratar.</p>
           </div>
           <div class="service-grid">
-            <article class="service-card reveal">
-              <div class="service-card-top"><span class="service-icon icon-blue"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="4" width="17" height="13" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 20h7M12 17v3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><span>01</span></div>
-              <h3>Desarrollo Web</h3><p>Páginas claras y adaptables que ayudan a explicar tus servicios y facilitan el contacto.</p>
-              <a href="#contacto" class="card-link">Crear mi proyecto <span aria-hidden="true">↗</span></a>
+            <article class="service-card service-web">
+              <div class="card-top"><span class="service-number">01</span><span class="service-symbol" aria-hidden="true">↗</span></div>
+              <p class="service-tag">PÁGINAS WEB</p><h3>Una landing para tu negocio.</h3>
+              <p>Una página enfocada para explicar un servicio, presentar tu negocio e invitar a que te contacten.</p>
+              <ul><li>Una página, hasta 3 secciones en el paquete inicial</li><li>Diseño adaptable, SEO básico y archivos fuente</li><li>Contenido e imágenes los aporta el cliente</li></ul>
+              <div class="service-bottom"><strong>Desde $80 <small>USD · Fiverr</small></strong><a href="https://www.fiverr.com/juanda812/build-a-responsive-landing-page-for-your-small-business" target="_blank" rel="noopener noreferrer" aria-label="Ver el servicio de landing page en Fiverr">Ver alcance <span aria-hidden="true">↗</span></a></div>
             </article>
-            <article class="service-card featured-card reveal reveal-delay-sm">
-              <div class="service-card-top"><span class="service-icon icon-dark"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/></svg></span><span>02</span></div>
-              <h3>Inteligencia Artificial</h3><p>Prototipos y funciones con IA cuando aportan valor a un problema concreto.</p>
-              <a href="#contacto" class="card-link">Solicitar consulta <span aria-hidden="true">↗</span></a>
-              <div class="ai-card-art" aria-hidden="true"><span></span><i></i><b>✦</b></div>
+            <article class="service-card service-fix">
+              <div class="card-top"><span class="service-number">02</span><span class="service-symbol" aria-hidden="true">⌘</span></div>
+              <p class="service-tag">HTML · CSS · JAVASCRIPT</p><h3>Arregla un detalle del frontend.</h3>
+              <p>Una corrección concreta de interfaz o diseño adaptable, con el problema y el resultado esperado definidos de antemano.</p>
+              <ul><li>Un problema de interfaz por pedido</li><li>Revisión del alcance antes de ordenar</li><li>Otros cambios se cotizan aparte</li></ul>
+              <div class="service-bottom"><strong>Desde $49 <small>USD · Contra</small></strong><a href="https://contra.com/s/MEXWkoEX-fix-one-mobile-layout-or-frontend-issue-or-html-css-and-js" target="_blank" rel="noopener noreferrer" aria-label="Ver el servicio de corrección frontend en Contra">Ver alcance <span aria-hidden="true">↗</span></a></div>
             </article>
-            <article class="service-card reveal reveal-delay-md">
-              <div class="service-card-top"><span class="service-icon icon-mint"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 7h10l-3-3M19 17H9l3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 7a5 5 0 0 1 4 4M9 17a5 5 0 0 1-4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><span>03</span></div>
-              <h3>Automatización</h3><p>Exploramos flujos sencillos para reducir tareas manuales y errores repetidos.</p>
-              <a href="#contacto" class="card-link">Optimizar mi negocio <span aria-hidden="true">↗</span></a>
+            <article class="service-card service-copy">
+              <div class="card-top"><span class="service-number">03</span><span class="service-symbol" aria-hidden="true">Aa</span></div>
+              <p class="service-tag">INGLÉS → ESPAÑOL LATINOAMERICANO</p><h3>Localiza el texto de tu web.</h3>
+              <p>Traducción y adaptación del contenido para que suene natural en español y mantenga la intención original.</p>
+              <ul><li>El paquete inicial cubre hasta 300 palabras fuente</li><li>Se conserva el tono y el significado</li><li>No incluye edición del código</li></ul>
+              <div class="service-bottom"><strong>Desde $20 <small>USD · Fiverr</small></strong><a href="https://www.fiverr.com/juanda812/translate-and-localize-your-website-from-english-to-latin-american-spanish" target="_blank" rel="noopener noreferrer" aria-label="Ver el servicio de localización web en Fiverr">Ver alcance <span aria-hidden="true">↗</span></a></div>
             </article>
-            <article class="service-card reveal reveal-delay-lg">
-              <div class="service-card-top"><span class="service-icon icon-lilac"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 12h15M12 4.5v15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.6"/></svg></span><span>04</span></div>
-              <h3>Soluciones Empresariales</h3><p>Interfaces y herramientas web ajustadas al alcance de cada proyecto.</p>
-              <a href="#contacto" class="card-link">Hablar de mi solución <span aria-hidden="true">↗</span></a>
+            <article class="service-card service-ui">
+              <div class="card-top"><span class="service-number">04</span><span class="service-symbol" aria-hidden="true">{ }</span></div>
+              <p class="service-tag">PRODUCTOS DIGITALES · UI</p><h3>Adapta tus textos de interfaz.</h3>
+              <p>Localización de etiquetas y mensajes de producto, cuidando claves, variables y términos que no deben cambiar.</p>
+              <ul><li>Paquete inicial: hasta 250 palabras en un archivo</li><li>Se entrega el texto localizado</li><li>La integración al producto no está incluida</li></ul>
+              <div class="service-bottom"><strong>Desde $20 <small>USD · Fiverr</small></strong><a href="https://www.fiverr.com/juanda812/localize-your-saas-ui-strings-into-latin-american-spanish" target="_blank" rel="noopener noreferrer" aria-label="Ver el servicio de localización de interfaz en Fiverr">Ver alcance <span aria-hidden="true">↗</span></a></div>
             </article>
           </div>
+          <p class="fine-note">Los precios son valores iniciales de las fichas enlazadas. Revisa en Fiverr o Contra el alcance, el plazo, los extras y las condiciones vigentes.</p>
+        </div>
+      </section>
+
+      <section class="section work-section" id="trabajo">
+        <div class="container">
+          <div class="section-head work-head">
+            <div><p class="eyebrow">02 / Trabajo seleccionado</p><h2>Un sitio publicado.<br /><em>Demos para explorar.</em></h2></div>
+            <p>CIVILTELECOM es un sitio publicado. Andes Café, Forma y Website Brief Builder son proyectos independientes de portafolio, no encargos de clientes.</p>
+          </div>
+          <article class="case-card">
+            <a class="case-image" href="https://juanda832.github.io/civiltelecom/" target="_blank" rel="noopener noreferrer" aria-label="Abrir el sitio publicado de CIVILTELECOM"><img src="assets/civiltelecom-site.png" width="1265" height="712" loading="lazy" alt="Captura del sitio empresarial publicado de CIVILTELECOM" /></a>
+            <div class="case-copy"><p class="project-kicker">SITIO EMPRESARIAL PUBLICADO · 5 PÁGINAS</p><h3>CIVILTELECOM S.R.L.</h3><p>Desarrollé cinco páginas conectadas para presentar servicios, proyectos y formas de contacto. Puedes abrir el sitio y revisar la navegación en tu propio dispositivo.</p><p class="fine-note">Las imágenes del sitio son ilustraciones generadas con IA. El formulario prepara un resumen, pero no envía mensajes.</p><div class="case-links"><a href="https://juanda832.github.io/civiltelecom/" target="_blank" rel="noopener noreferrer">Ver sitio publicado ↗</a><a href="https://github.com/juanda832/civiltelecom" target="_blank" rel="noopener noreferrer">Revisar código ↗</a></div></div>
+          </article>
+          <div class="demo-grid">
+            <article class="demo-card"><a href="https://juanda832.github.io/andes-cafe/" target="_blank" rel="noopener noreferrer" aria-label="Explorar la demo Andes Café"><img src="assets/andes-cafe-2026.jpg" width="1500" height="844" loading="lazy" alt="Fotografía generada con IA para el concepto ficticio de Andes Café" /></a><div class="demo-body"><p class="project-kicker">CONCEPTO FICTICIO · HOSPITALIDAD</p><h3>Andes Café</h3><p>Un sitio de cafetería con menú filtrable y una vista previa de reserva que funciona localmente.</p><a href="https://juanda832.github.io/andes-cafe/" target="_blank" rel="noopener noreferrer">Explorar demo ↗</a></div></article>
+            <article class="demo-card"><a href="https://juanda832.github.io/flowdesk/" target="_blank" rel="noopener noreferrer" aria-label="Explorar la demo Forma"><img src="assets/forma-preview.png" loading="lazy" alt="Vista previa de la demo ficticia Forma, un concepto de producto digital" /></a><div class="demo-body"><p class="project-kicker">CONCEPTO FICTICIO · PRODUCTO DIGITAL</p><h3>Forma</h3><p>Una landing de producto con pestañas, una lista de tareas y controles de precios ilustrativos.</p><a href="https://juanda832.github.io/flowdesk/" target="_blank" rel="noopener noreferrer">Explorar demo ↗</a></div></article>
+          </div>
+          <p class="fine-note demos-note">Andes Café y Forma son marcas ficticias. Sus formularios son vistas previas: no reservan, no crean cuentas y no envían datos. La fotografía de Andes Café fue generada con IA.</p>
         </div>
       </section>
 
       <section class="section process" id="proceso">
         <div class="container">
-          <div class="section-header process-header reveal"><div><p class="eyebrow">02 — Cómo trabajamos</p><h2>Un proceso claro para construir con <em>confianza.</em></h2></div><p>Menos incertidumbre, más dirección. Cada fase tiene un propósito y una decisión compartida.</p></div>
-          <ol class="process-list">
-            <li class="process-step reveal"><span class="process-index">01</span><div class="process-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.5" stroke="currentColor" stroke-width="1.6"/><path d="m15 15 4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div><h3>Descubrimiento</h3><p>Analizamos las necesidades del negocio.</p></li>
-            <li class="process-step reveal reveal-delay-sm"><span class="process-index">02</span><div class="process-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 18.5h14M7 15.5l3.1-3.1 2.3 2.3L17.5 9.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 5.5h14v13H5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div><h3>Diseño</h3><p>Creamos experiencias digitales modernas.</p></li>
-            <li class="process-step reveal reveal-delay-md"><span class="process-index">03</span><div class="process-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m8.5 8-4 4 4 4M15.5 8l4 4-4 4M13.5 5l-3 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Desarrollo</h3><p>Construimos soluciones rápidas y seguras.</p></li>
-            <li class="process-step reveal reveal-delay-lg"><span class="process-index">04</span><div class="process-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m5 12 4.2 4.2L19 6.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/></svg></div><h3>Lanzamiento</h3><p>Publicamos y optimizamos el proyecto.</p></li>
-          </ol>
+          <div class="section-head"><div><p class="eyebrow">03 / Cómo trabajamos</p><h2>De la idea a la entrega,<br /><em>paso a paso.</em></h2></div><p>La comunicación y el alcance quedan en la plataforma que elijas.</p></div>
+          <ol class="process-list"><li><span>01</span><h3>Me cuentas</h3><p>Tu objetivo, público, referencias y materiales disponibles.</p></li><li><span>02</span><h3>Acordamos el alcance</h3><p>Secciones, funciones, plazo, revisiones y precio antes de empezar.</p></li><li><span>03</span><h3>Construyo y revisas</h3><p>Te comparto el trabajo dentro de las revisiones incluidas.</p></li><li><span>04</span><h3>Recibes los archivos</h3><p>Entrega de los archivos y notas acordadas para continuar.</p></li></ol>
         </div>
       </section>
 
-      <section class="section projects" id="proyectos">
-        <div class="container">
-          <div class="section-header reveal"><div><p class="eyebrow">03 — Proyecto destacado</p><h2>Una presencia digital a la altura de un gran <em>proyecto.</em></h2></div><a class="text-action" href="#contacto">Quiero un proyecto así <span aria-hidden="true">↗</span></a></div>
-          <article class="case-study reveal">
-            <div class="case-image-wrap"><img src="assets/civiltelecom-site.png" width="1265" height="712" alt="Captura del sitio empresarial publicado de CIVILTELECOM S.R.L." loading="lazy" decoding="async" /><div class="case-image-shade"></div><span class="case-label">SITIO PUBLICADO / 01</span><span class="case-arrow" aria-hidden="true">↗</span></div>
-            <div class="case-details"><div><p class="case-kicker">Sitio empresarial publicado · Cinco páginas</p><h3>CIVILTELECOM S.R.L.</h3><p class="case-copy">Desarrollé cinco páginas conectadas para presentar servicios, proyectos y formas de contacto. Revisa la navegación y el diseño en tu propio dispositivo. Las imágenes del sitio son ilustraciones generadas con IA; su formulario prepara un resumen, pero no envía mensajes.</p></div><div class="case-stack"><span>Tecnologías</span><ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul><a href="https://juanda832.github.io/civiltelecom/" target="_blank" rel="noopener noreferrer" class="button button-dark">Ver sitio publicado <span aria-hidden="true">↗</span></a><a href="https://github.com/juanda832/civiltelecom" target="_blank" rel="noopener noreferrer" class="text-action">Revisar código <span aria-hidden="true">↗</span></a></div></div>
-          </article>
-        </div>
+      <section class="about-section" id="sobre-mi">
+        <div class="container about-inner"><div><p class="eyebrow">04 / Sobre mí</p><h2>Hola, soy <em>Juan Daniel.</em></h2><p>Desarrollo páginas y pequeñas experiencias web desde La Paz, Bolivia. Trabajo principalmente con HTML, CSS y JavaScript; también puedo trabajar con React, Next.js y TypeScript cuando el proyecto lo necesita.</p><p>Me gusta que el proceso sea sencillo: conversar sobre el objetivo, definir qué está incluido y entregar un resultado que puedas revisar y conservar.</p><a class="text-link" href="https://github.com/juanda832" target="_blank" rel="noopener noreferrer">Ver mi código público en GitHub ↗</a></div><div class="about-card"><span class="about-mark" aria-hidden="true">J</span><p>Disponible para proyectos<br /><strong>remotos y en Bolivia</strong></p><span>La Paz · UTC−4</span><small>El retrato de esta página fue editado con IA a partir de una foto propia.</small></div></div>
       </section>
 
-      <section class="section about" id="nosotros">
-        <div class="container about-layout">
-          <div class="about-content reveal"><p class="eyebrow">04 — Sobre mí</p><h2>Una web útil empieza por entender a las personas que la van a <em>usar.</em></h2><p>Soy Juan Daniel, desarrollador web en La Paz. Trabajo con HTML, CSS y JavaScript, y también con React, Next.js y TypeScript cuando el proyecto lo requiere.</p><p>En Nexora Digital muestro cómo presentaría una oferta web clara. Antes de empezar un encargo, acordamos las secciones, el contenido, las revisiones y la entrega.</p><a class="text-action" href="#contacto">Cuéntame qué necesitas <span aria-hidden="true">↗</span></a></div>
-          <aside class="founder-card reveal reveal-delay-sm"><div class="founder-top"><span class="founder-monogram">JDM</span><span class="founder-status"><i></i> La Paz, Bolivia 🇧🇴</span></div><div class="founder-portrait"><img src="assets/juanda.jpg" width="1280" height="1280" alt="Retrato de Juan Daniel Marín" loading="lazy" /></div><div class="founder-info"><p>Desarrollador · La Paz, Bolivia</p><h3>Juan Daniel<br />Marín</h3><span>Web developer</span></div><div class="founder-signature">Nexora <i>Digital</i></div></aside>
-        </div>
-      </section>
-
-      <section class="conversion-strip">
-        <div class="container conversion-content reveal"><p>¿Quieres que tu negocio tenga una página clara y fácil de usar?</p><a class="button button-primary" href="#contacto">Ver cómo trabajar conmigo <span aria-hidden="true">↗</span></a></div>
-      </section>
-
-      <section class="section contact" id="contacto">
-        <div class="contact-grid-lines" aria-hidden="true"></div>
-        <div class="container contact-layout">
-          <div class="contact-content reveal"><p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Hablemos de tu web</p><h2>Cuéntame qué necesita tu <em>negocio.</em></h2><p>Escríbeme por Contra o Fiverr con tu objetivo, las secciones que imaginas y cualquier sitio que te guste. Te responderé con una propuesta de alcance y plazo.</p><p class="contact-location"><span aria-hidden="true">⌖</span> La Paz, Bolivia 🇧🇴 · Español e inglés</p><div class="contact-socials"><a href="https://github.com/juanda832" target="_blank" rel="noopener noreferrer"><span>GH</span> Ver código en GitHub</a><a href="https://juanda832.github.io/" target="_blank" rel="noopener noreferrer"><span>↗</span> Ver portafolio completo</a></div></div>
-          <div class="contact-form contact-options reveal reveal-delay-sm">
-            <div class="form-heading"><span>Elige dónde conversar</span><i aria-hidden="true">↗</i></div>
-            <p>Ambas plataformas muestran el alcance del servicio antes de contratar. Puedes enviar primero tu idea y pedir una propuesta concreta.</p>
-            <a class="button button-dark" href="https://contra.com/s/UrWEg67k-custom-responsive-landing-page-or-html-css-and-java-script" target="_blank" rel="noopener noreferrer">Hablar conmigo en Contra <span aria-hidden="true">↗</span></a>
-            <a class="button button-primary" href="https://www.fiverr.com/juanda812/build-a-responsive-landing-page-for-your-small-business" target="_blank" rel="noopener noreferrer">Ver paquetes en Fiverr <span aria-hidden="true">↗</span></a>
-            <p class="contact-hint">No se envían datos desde esta página. La conversación se inicia al abrir la plataforma que elijas.</p>
-          </div>
-        </div>
+      <section class="contact-section" id="contacto">
+        <div class="container contact-inner"><div><p class="eyebrow">05 / Contacto</p><h2>¿Qué necesitas<br /><em>poner en línea?</em></h2><p>Envíame tu idea por la plataforma que prefieras. Te confirmaré si encaja con el servicio y qué incluye antes de empezar.</p></div><div class="contact-actions"><a class="button button-primary" href="https://www.fiverr.com/juanda812/build-a-responsive-landing-page-for-your-small-business" target="_blank" rel="noopener noreferrer">Escríbeme en Fiverr <span aria-hidden="true">↗</span></a><a class="button button-light" href="https://contra.com/s/UrWEg67k-custom-responsive-landing-page-or-html-css-and-java-script" target="_blank" rel="noopener noreferrer">Ver mi servicio en Contra <span aria-hidden="true">↗</span></a><p>El formulario de esta página no recopila datos. Los mensajes se envían en la plataforma que abras.</p></div></div>
       </section>
     </main>
 
-    <footer class="site-footer">
-      <div class="container footer-top"><a class="brand footer-brand" href="#inicio"><span class="brand-symbol" aria-hidden="true">N</span><span>Nexora<span class="brand-accent">Digital</span></span></a><p>Proyecto de portafolio de Juan Daniel Marín.<br />Desarrollo web desde La Paz, Bolivia.</p><nav aria-label="Navegación secundaria"><a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#nosotros">Sobre mí</a><a href="#contacto">Contacto</a></nav><a class="footer-email" href="https://contra.com/s/UrWEg67k-custom-responsive-landing-page-or-html-css-and-java-script" target="_blank" rel="noopener noreferrer">Conversemos en Contra ↗</a></div>
-      <div class="container footer-bottom"><span>Nexora Digital © 2026</span><span>La Paz, Bolivia 🇧🇴</span><span>Diseño de portafolio · Sin cifras de clientes</span></div>
-    </footer>
-
-    <script src="js/main.js" defer></script>
+    <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="#inicio"><span class="brand-mark" aria-hidden="true">N</span><span>Nexora<span class="brand-light">Digital</span></span></a><p>Portafolio personal de Juan Daniel Marín.<br />Desarrollo web desde La Paz, Bolivia.</p><div class="footer-links"><a href="#servicios">Servicios</a><a href="#trabajo">Trabajo</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a></div><span class="copyright">© 2026 · Las demos se identifican como conceptos.</span></div></footer>
   </body>
 </html>
