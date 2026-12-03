@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Andes Café · Demo de reservas y consultas | Nexora Digital</title>
+<meta name="description" content="Prueba dos maneras de recibir clientes desde una landing page: un enlace a reservas y un formulario de consultas. Una demo de Nexora Digital.">
+<style>
+:root{color-scheme:light;--ink:#252a21;--muted:#535b4f;--paper:#f5f3eb;--line:#cfcdc1;--green:#334b37;--white:#fffefa}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}a{color:inherit}button,select{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #a65330;outline-offset:3px}[hidden]{display:none!important}
+.wrap{max-width:1140px;margin:auto;padding:0 clamp(18px,4vw,54px)}header,.foot{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:21px 0;border-bottom:1px solid var(--line)}.word{font-weight:750;text-decoration:none;letter-spacing:-.04em}.lang{border:0;background:transparent;text-decoration:underline;text-underline-offset:4px;color:var(--muted);min-height:36px}
+main{padding:32px 0 20px}.intro{max-width:760px;margin-bottom:25px}.intro h1{font:500 clamp(34px,5vw,64px)/1.04 Georgia,serif;letter-spacing:-.045em;margin:0 0 12px}.intro p,.note{color:var(--muted);margin:0}.plans{display:flex;gap:8px;margin:18px 0 14px;flex-wrap:wrap}.plan{border:1px solid var(--line);border-radius:50px;background:var(--white);color:var(--ink);padding:10px 19px}.plan[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}.stage{display:grid;grid-template-columns:1fr 1.05fr;background:var(--white);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.photo{position:relative;background:#3d3a29;min-height:380px}.photo img{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover}.photo:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,19,12,.65),transparent 75%)}.caption{position:absolute;z-index:1;bottom:27px;left:30px;right:16px;color:#fff}.cafe{font:italic 48px/1.1 Georgia,serif}.caption p{margin:.5em 0 0;font-size:14px}.panel{padding:clamp(22px,4vw,44px);align-self:center;min-height:358px}.panel h2{font:500 clamp(27px,3.5vw,39px)/1.08 Georgia,serif;letter-spacing:-.035em;margin:0 0 14px}.panel p{margin:0 0 18px}.action,.secondary{border:0;border-radius:8px;padding:12px 18px;min-height:44px;font-weight:650}.action{color:white;background:var(--green)}.secondary{background:#eceee4;color:var(--ink)}.back{display:block;padding:6px 0;border:0;background:none;color:var(--muted);text-decoration:underline;margin:0 0 12px}.field{margin:12px 0}.field label{display:block;font-size:14px;font-weight:650;margin:0 0 3px}.field select{padding:8px;width:100%;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink)}.receipt{padding:12px 17px;border-left:3px solid var(--green);background:#f0f2e9;margin-bottom:18px}.receipt strong{display:block}.note{font-size:13px;margin:12px 0 26px}.foot{border-top:1px solid var(--line);border-bottom:0;font-size:15px}.foot a{font-weight:700;text-underline-offset:4px}.choose{display:flex;gap:8px;flex-wrap:wrap}noscript{display:block;padding:12px}
+@media(max-width:690px){.stage{grid-template-columns:1fr}.photo{min-height:170px}.caption{bottom:17px;left:21px}.cafe{font-size:35px}.panel{min-height:245px}.foot{align-items:flex-start;flex-direction:column;gap:6px}main{padding-top:23px}}
+</style>
+</head>
+<body><div class="wrap">
+<header><a class="word" href="../">Nexora Digital</a><button class="lang" id="language" type="button">English</button></header>
+<main><div class="intro"><h1 id="heading"></h1><p id="explain"></p></div>
+<div class="plans" role="group" id="plans"><button type="button" class="plan" id="launch">Launch Page · US$80</button><button type="button" class="plan" id="lead">Lead Builder · US$120</button></div>
+<div class="stage"><div class="photo"><img src="../assets/andes-cafe-2026.jpg" alt="" width="1500" height="844"><div class="caption"><span class="cafe">Andes Café</span><p id="credit"></p></div></div><section class="panel" id="panel" aria-live="polite"></section></div>
+<p class="note" id="notice"></p><noscript>Activa JavaScript para probar la demostración. Enable JavaScript to try the demo.</noscript></main>
+<footer class="foot"><span id="footmsg"></span><a id="buy" href="https://www.fiverr.com/juanda812/build-a-responsive-landing-page-for-your-small-business">Fiverr ↗</a></footer>
+</div>
+<script>
+const words = {
+ es:{heading:'¿Reserva o consulta?',explain:'Prueba la página de una cafetería desde el lado del cliente. Cambia de paquete para ver qué pasa después del primer clic.',group:'Elegir paquete',credit:'Cafetería ficticia · Muestra de portafolio',notice:'Simulación con datos de ejemplo. No se hacen reservas, no se envían correos y no se guardan datos.',foot:'¿Cuál de estos recorridos necesita tu negocio?',buy:'Ver paquetes en Fiverr ↗',start:'Reserva una mesa',intro:'¿Ya usas un calendario de reservas? El botón lleva al visitante directamente a ese servicio.',open:'Abrir calendario de ejemplo →',calendar:'Calendario de reservas',calText:'Así llegaría el cliente a tu proveedor habitual. Elige una hora de ejemplo.',end:'Horario seleccionado',endMsg:'En tu web, el proveedor de reservas se encarga de confirmar la cita y avisar al negocio.',slot:'Mesa para dos',change:'Volver al inicio',form:'Consulta para un evento',formText:'Si necesitas saber más antes de cotizar, el cliente puede dejarte los detalles desde la misma página.',kind:'Tipo de evento',size:'Número de personas',kinds:['Desayuno de equipo','Celebración privada','Degustación de café'],send:'Enviar consulta de ejemplo →',inbox:'Bandeja del negocio',arrived:'Nueva consulta de Alex Rivera',received:'Estos son los datos que recibirías para preparar una cotización. En la entrega real, conecto el formulario a tu cuenta compatible y compruebo el envío.',retry:'Probar otra consulta',subject:'Asunto',people:'Personas',from:'Remitente de ejemplo'},
+ en:{heading:'Booking or inquiry?',explain:'Try a café landing page as a customer. Switch packages to see what happens after the first click.',group:'Choose a package',credit:'Fictional café · Portfolio sample',notice:'Demo with sample data. It does not book tables, send emails or store information.',foot:'Which approach fits your business?',buy:'View packages on Fiverr ↗',start:'Book a table',intro:'Already use a booking calendar? One button takes a visitor straight to the service you use.',open:'Open sample calendar →',calendar:'Booking calendar',calText:'This is where a customer would reach your booking provider. Choose a sample time.',end:'Time selected',endMsg:'On your live site, your booking provider handles confirmation and notifies your business.',slot:'Table for two',change:'Back to start',form:'Ask about an event',formText:'When you need details before quoting, visitors can send their request from the page.',kind:'Event type',size:'Number of guests',kinds:['Team breakfast','Private celebration','Coffee tasting'],send:'Send sample inquiry →',inbox:'Business inbox',arrived:'New inquiry from Alex Rivera',received:'These are the details you would receive to prepare a quote. For a live delivery, I connect the form to your compatible account and check submission.',retry:'Try another inquiry',subject:'Subject',people:'Guests',from:'Sample sender'}
+};
+const byId=id=>document.getElementById(id);
+let language=new URLSearchParams(location.search).get('lang')==='en'?'en':'es',plan='launch',step=0,time='',kind=0,guests=8;
+function selectPlan(next){plan=next;step=0;render();}
+function render(focus=false){
+ const w=words[language];document.documentElement.lang=language;byId('language').textContent=language==='es'?'English':'Español';
+ for(const k of ['heading','explain','credit','notice','buy'])byId(k).textContent=w[k];
+ byId('plans').setAttribute('aria-label',w.group);byId('footmsg').textContent=w.foot;
+ for(const k of ['launch','lead'])byId(k).setAttribute('aria-pressed',String(plan===k));
+ const p=byId('panel');p.replaceChildren();
+ function node(tag,text,cls){const el=document.createElement(tag);if(text)el.textContent=text;if(cls)el.className=cls;return el;}
+ function heading(text){const h=node('h2',text);h.tabIndex=-1;p.append(h);if(focus)h.focus({preventScroll:true});}
+ function button(text,fn,cls='action'){const b=node('button',text,cls);b.type='button';b.onclick=fn;return b;}
+ function advance(n){step=n;render(true);}
+ if(plan==='launch'){
+   if(step===0){heading(w.start);p.append(node('p',w.intro),button(w.open,()=>advance(1)));}
+   if(step===1){heading(w.calendar);p.append(node('p',w.calText));const times=node('div',null,'choose');for(const slot of ['09:00','10:30','12:00'])times.append(button(slot,()=>{time=slot;advance(2);},'secondary'));p.append(times);}
+   if(step===2){heading(w.end);p.append(node('div',w.slot+' · '+time,'receipt'),node('p',w.endMsg));}
+   if(step>0)p.append(button(w.change,()=>advance(0),'back'));
+ }else if(step===0){
+   heading(w.form);p.append(node('p',w.formText));const form=node('form');form.addEventListener('submit',e=>{e.preventDefault();advance(1);});
+   function field(label,id,values,current,change){const box=node('div',null,'field'),lbl=node('label',label),sel=node('select');lbl.htmlFor=id;sel.id=id;for(const [i,val] of values.entries()){const opt=node('option',String(val));opt.value=String(i);opt.selected=i===current;sel.append(opt);}sel.onchange=()=>change(Number(sel.value));box.append(lbl,sel);return box;}
+   const sizes=[4,8,12,20];form.append(field(w.kind,'event-type',w.kinds,kind,i=>kind=i),field(w.size,'guest-count',sizes,sizes.indexOf(guests),i=>guests=sizes[i]));const submit=node('button',w.send,'action');submit.type='submit';form.append(submit);p.append(form);
+ }else{heading(w.inbox);const receipt=node('div',null,'receipt');receipt.append(node('strong',w.arrived),node('div',w.subject+' · '+w.kinds[kind]),node('div',w.people+' · '+guests),node('div',w.from+' · alex@example.com'));p.append(receipt,node('p',w.received),button(w.retry,()=>advance(0),'secondary'));}
+}
+byId('launch').onclick=()=>selectPlan('launch');byId('lead').onclick=()=>selectPlan('lead');
+byId('language').onclick=()=>{language=language==='es'?'en':'es';render();};render();
+</script></body></html>
