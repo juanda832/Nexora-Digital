@@ -11,6 +11,7 @@
 main{padding:32px 0 20px}.intro{max-width:760px;margin-bottom:25px}.intro h1{font:500 clamp(34px,5vw,64px)/1.04 Georgia,serif;letter-spacing:-.045em;margin:0 0 12px}.intro p,.note{color:var(--muted);margin:0}.plans{display:flex;gap:8px;margin:18px 0 14px;flex-wrap:wrap}.plan{border:1px solid var(--line);border-radius:50px;background:var(--white);color:var(--ink);padding:10px 19px}.plan[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}.stage{display:grid;grid-template-columns:1fr 1.05fr;background:var(--white);border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .photo{position:relative;background:#3d3a29;min-height:380px}.photo img{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover}.photo:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,19,12,.65),transparent 75%)}.caption{position:absolute;z-index:1;bottom:27px;left:30px;right:16px;color:#fff}.cafe{font:italic 48px/1.1 Georgia,serif}.caption p{margin:.5em 0 0;font-size:14px}.panel{padding:clamp(22px,4vw,44px);align-self:center;min-height:358px}.panel h2{font:500 clamp(27px,3.5vw,39px)/1.08 Georgia,serif;letter-spacing:-.035em;margin:0 0 14px}.panel p{margin:0 0 18px}.action,.secondary{border:0;border-radius:8px;padding:12px 18px;min-height:44px;font-weight:650}.action{color:white;background:var(--green)}.secondary{background:#eceee4;color:var(--ink)}.back{display:block;padding:6px 0;border:0;background:none;color:var(--muted);text-decoration:underline;margin:0 0 12px}.field{margin:12px 0}.field label{display:block;font-size:14px;font-weight:650;margin:0 0 3px}.field select{padding:8px;width:100%;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink)}.receipt{padding:12px 17px;border-left:3px solid var(--green);background:#f0f2e9;margin-bottom:18px}.receipt strong{display:block}.note{font-size:13px;margin:12px 0 26px}.foot{border-top:1px solid var(--line);border-bottom:0;font-size:15px}.foot a{font-weight:700;text-underline-offset:4px}.choose{display:flex;gap:8px;flex-wrap:wrap}noscript{display:block;padding:12px}
 @media(max-width:690px){.stage{grid-template-columns:1fr}.photo{min-height:170px}.caption{bottom:17px;left:21px}.cafe{font-size:35px}.panel{min-height:245px}.foot{align-items:flex-start;flex-direction:column;gap:6px}main{padding-top:23px}}
+.resources{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px 25px;margin:22px 0;color:var(--green);font-size:15px}.resources a,.resources summary{font-weight:650;text-decoration:underline;text-underline-offset:4px}.resources summary{cursor:pointer}.resources details[open]{flex-basis:100%}.resources video{display:block;width:min(100%,720px);height:auto;margin-top:12px;background:#18212a;border-radius:8px}
 </style>
 </head>
 <body><div class="wrap">
@@ -18,7 +19,17 @@ main{padding:32px 0 20px}.intro{max-width:760px;margin-bottom:25px}.intro h1{fon
 <main><div class="intro"><h1 id="heading"></h1><p id="explain"></p></div>
 <div class="plans" role="group" id="plans"><button type="button" class="plan" id="launch">Launch Page · US$80</button><button type="button" class="plan" id="lead">Lead Builder · US$120</button></div>
 <div class="stage"><div class="photo"><img src="../assets/andes-cafe-2026.jpg" alt="" width="1500" height="844"><div class="caption"><span class="cafe">Andes Café</span><p id="credit"></p></div></div><section class="panel" id="panel" aria-live="polite"></section></div>
-<p class="note" id="notice"></p><noscript>Activa JavaScript para probar la demostración. Enable JavaScript to try the demo.</noscript></main>
+<p class="note" id="notice"></p>
+<div class="resources">
+  <a id="scope" href="propuesta-es.pdf" lang="es">Qué incluye Lead Builder (PDF)</a>
+  <details>
+    <summary id="film">Ver el trabajo en 24 segundos</summary>
+    <video controls playsinline preload="none" poster="media/video-cover.jpg" aria-labelledby="film">
+      <source src="media/landing-pages.mp4" type="video/mp4">
+    </video>
+  </details>
+</div>
+<noscript>Activa JavaScript para probar la demostración. Enable JavaScript to try the demo.</noscript></main>
 <footer class="foot"><span id="footmsg"></span><a id="buy" href="https://www.fiverr.com/juanda812/build-a-responsive-landing-page-for-your-small-business">Fiverr ↗</a></footer>
 </div>
 <script>
@@ -27,11 +38,20 @@ const words = {
  en:{heading:'Booking or inquiry?',explain:'Try a café landing page as a customer. Switch packages to see what happens after the first click.',group:'Choose a package',credit:'Fictional café · Portfolio sample',notice:'Demo with sample data. It does not book tables, send emails or store information.',foot:'Which approach fits your business?',buy:'View packages on Fiverr ↗',start:'Book a table',intro:'Already use a booking calendar? One button takes a visitor straight to the service you use.',open:'Open sample calendar →',calendar:'Booking calendar',calText:'This is where a customer would reach your booking provider. Choose a sample time.',end:'Time selected',endMsg:'On your live site, your booking provider handles confirmation and notifies your business.',slot:'Table for two',change:'Back to start',form:'Ask about an event',formText:'When you need details before quoting, visitors can send their request from the page.',kind:'Event type',size:'Number of guests',kinds:['Team breakfast','Private celebration','Coffee tasting'],send:'Send sample inquiry →',inbox:'Business inbox',arrived:'New inquiry from Alex Rivera',received:'These are the details you would receive to prepare a quote. For a live delivery, I connect the form to your compatible account and check submission.',retry:'Try another inquiry',subject:'Subject',people:'Guests',from:'Sample sender'}
 };
 const byId=id=>document.getElementById(id);
-let language=new URLSearchParams(location.search).get('lang')==='en'?'en':'es',plan='launch',step=0,time='',kind=0,guests=8;
+const query = new URLSearchParams(location.search);
+let language = query.get('lang') === 'en' ? 'en' : 'es';
+let plan = query.get('package') === 'lead' ? 'lead' : 'launch';
+let step=0,time='',kind=0,guests=8;
 function selectPlan(next){plan=next;step=0;render();}
 function render(focus=false){
  const w=words[language];document.documentElement.lang=language;byId('language').textContent=language==='es'?'English':'Español';
  for(const k of ['heading','explain','credit','notice','buy'])byId(k).textContent=w[k];
+ const english = language === 'en';
+ const scope = byId('scope');
+ scope.href = english ? 'scope-en.pdf' : 'propuesta-es.pdf';
+ scope.lang = language;
+ scope.textContent = english ? 'What Lead Builder includes (PDF)' : 'Qué incluye Lead Builder (PDF)';
+ byId('film').textContent = english ? 'See the work in 24 seconds' : 'Ver el trabajo en 24 segundos';
  byId('plans').setAttribute('aria-label',w.group);byId('footmsg').textContent=w.foot;
  for(const k of ['launch','lead'])byId(k).setAttribute('aria-pressed',String(plan===k));
  const p=byId('panel');p.replaceChildren();
